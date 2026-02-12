@@ -1,0 +1,24 @@
+[
+  {
+    "policy_number": "POL123",
+    "vehicle": "MH12AB1234",
+    "valid_till": "2027-03-01",
+    "start_date": "2024-03-01",
+    "coverage_limit": 100000,
+    "claim_type": "vehicle",
+    "status": "active",
+    "risk_flag": false,
+    "duplicate_lock": false
+  },
+  {
+    "policy_number": "POL999",
+    "vehicle": "MH14XY7788",
+    "valid_till": "2023-01-01",
+    "start_date": "2022-01-01",
+    "coverage_limit": 50000,
+    "claim_type": "vehicle",
+    "status": "expired",
+    "risk_flag": true,
+    "duplicate_lock": true
+  }
+]
